@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+html2text
+redis
+sentence-transformers
+numpy
+mcp

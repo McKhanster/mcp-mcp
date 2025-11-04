@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "doc-embeddings": {
+      "command": "bash",
+      "args": ["-c", "cd /home/esel/Documents/doc-server && source venv/bin/activate && python doc_mcp_server.py"],
+      "env": {}
+    }
+  }
+}
